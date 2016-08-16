@@ -2,3 +2,4 @@
 - [ ] make text fields larger
 - [ ] pdf integration
 - [ ] boolean in grids
+- [ ] proper listerner registration / deregistration
