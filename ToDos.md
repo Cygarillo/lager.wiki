@@ -1,5 +1,5 @@
 - [ ] currency fields
-- [ ] make text fields larger
+- [X] make text fields larger
 - [ ] pdf integration
 - [ ] boolean in grids
-- [ ] proper listerner registration / deregistration
+- [X] proper listerner registration / deregistration
