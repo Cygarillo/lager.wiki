@@ -3,3 +3,4 @@
 - [ ] pdf integration
 - [ ] boolean in grids
 - [X] proper listerner registration / deregistration
+- [ ] regain selection after page change
