@@ -1,6 +1,8 @@
 - [ ] currency fields
 - [X] make text fields larger
 - [ ] pdf integration
-- [ ] boolean in grids
+- [X] boolean in grids
 - [X] proper listerner registration / deregistration
 - [X] regain selection after page change
+- [ ] filter only aktiv produkte in produkte View
+- [ ] filter only aktive produkte in bestellung erfasse
