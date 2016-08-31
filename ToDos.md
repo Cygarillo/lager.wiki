@@ -1,6 +1,6 @@
 - [ ] currency fields
 - [X] make text fields larger
-- [ ] pdf integration
+- [ ] pdf integration (https://github.com/apache/pdfbox)
 - [X] boolean in grids
 - [X] proper listerner registration / deregistration
 - [X] regain selection after page change
